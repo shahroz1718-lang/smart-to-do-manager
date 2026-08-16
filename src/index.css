@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Perforated edge along the left of the ledger card, like a torn stub */
+.ledger-perforation {
+  background-image: radial-gradient(circle, #EEF1F6 2.5px, transparent 2.6px);
+  background-size: 100% 14px;
+  background-position: 0 4px;
+}
+
+/* Slight rotated "stamp" used on completed tasks */
+.done-stamp {
+  transform: rotate(-6deg);
+}
